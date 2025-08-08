@@ -1,0 +1,39 @@
+.orderContainer {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 12px
+}
+
+.orderTitle {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 12px
+}
+
+.orderCard {
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    margin-bottom: 12px
+}
+
+.orderItems {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px
+}
+
+.orderItem {
+    display: flex;
+    gap: 10px;
+    align-items: center
+}
+
+.orderItem img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px
+}

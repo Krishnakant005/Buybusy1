@@ -1,0 +1,13 @@
+.logoutContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    background-color: #f8f9fa;
+}
+
+.logoutMessage {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #333;
+}

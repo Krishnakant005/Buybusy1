@@ -1,0 +1,58 @@
+.pageContainer {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.mainContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.productsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+    margin-top: 15px;
+}
+
+.loading {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 1.3rem;
+    color: #555;
+}
+
+.searchBar {
+    padding: 8px 14px;
+    border-radius: 25px;
+    border: 1.5px solid #ccc;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.searchBar:focus {
+    border-color: #4caf50;
+    box-shadow: 0 0 5px #4caf50;
+}
+
+.loadMoreBtn {
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    align-self: center;
+}
+
+.loadMoreBtn:disabled {
+    background-color: #a5d6a7;
+    cursor: not-allowed;
+}
